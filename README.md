@@ -55,6 +55,7 @@ Gracias por visitar y explorar mis soluciones.
 | [0011-container-with-most-water](https://github.com/Daniel-Cisneros-Rojas/LeetCode-Soluciones/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Daniel-Cisneros-Rojas/LeetCode-Soluciones/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Daniel-Cisneros-Rojas/LeetCode-Soluciones/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0035-search-insert-position](https://github.com/Daniel-Cisneros-Rojas/LeetCode-Soluciones/tree/main/0035-search-insert-position/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,6 +75,7 @@ Gracias por visitar y explorar mis soluciones.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Daniel-Cisneros-Rojas/LeetCode-Soluciones/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0035-search-insert-position](https://github.com/Daniel-Cisneros-Rojas/LeetCode-Soluciones/tree/main/0035-search-insert-position/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
